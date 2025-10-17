@@ -4,17 +4,23 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+
+
+
+
+
+Nome: Vinicius Henrique 
+Matricula: 871826
 
 ## Tela de inspeção com navegador
 
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
-
+![](<Captura de tela 2025-08-14 150129.png>)
 ## Tela de projeto no Replit
 
 `<Coloque aqui o print da tela do projeto no Replit>`
-
+![alt text](<Captura de tela 2025-08-14 172112.png>)
+![alt text](<Captura de tela 2025-08-14 172342.png>)
 
 ## Orientações sobre Linguagem MarkDown
 
